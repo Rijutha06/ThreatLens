@@ -85,7 +85,7 @@ export const threatLensApi = {
     return request<{ count: number; alerts: AlertItem[] }>(`/api/alerts${qs ? `?${qs}` : ""}`);
   },
   blocklist: () => request<BlocklistResponse>("/api/blocklist"),
-  listCases: (status?: string) => request<{ count: number; cases: CaseItem[] }>(/api/cases${status ? ?status=${encodeURIComponent(status)} : "}),
+  listCases: (status?: string) => request<{ count: number; cases: CaseItem[] }>(`/api/cases${status ? `?status=${encodeURIComponent(status)}` : ""}`),
   syncCti: (indicators: Array<{ type: string; value: string; confidence: number; source: string }>) =>
     request("/api/cti/sync", { method: "POST", body: JSON.stringify({ indicators }) }),
   ingestBatch: (events: Array<Record<string, unknown>>) =>
