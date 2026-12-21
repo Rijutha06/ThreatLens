@@ -1,0 +1,16 @@
+title: Suspicious C2 Domain Query
+id: tl-sigma-002
+status: experimental
+logsource:
+  category: proxy
+  product: network
+detection:
+  selection:
+    domain:
+      - "*.evil-c2.example"
+      - "brewertalk-drop.example"
+  condition: selection
+level: medium
+tags:
+  - attack.command_and_control
+  - attack.t1071.001
