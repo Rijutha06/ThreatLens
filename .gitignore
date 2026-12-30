@@ -1,7 +1,32 @@
+# Environment and secrets
 .env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
 __pycache__/
-*.pyc
+*.py[cod]
 *.db
+.pytest_cache/
+.mypy_cache/
+
+# Node.js
 node_modules/
 dist/
+npm-debug.log*
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary and backup files
+*.bak
+*.backup
+main_backup.py
+
+# Large datasets
 data/botsv2/

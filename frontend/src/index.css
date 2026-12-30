@@ -1,0 +1,143 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'Inter', sans-serif;
+  color: #e5e7eb;
+  background: #090d18;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --bg: #090d18;
+  --panel: #111827;
+  --panel-light: #172033;
+  --border: #263247;
+  --muted: #94a3b8;
+  --purple: #8b5cf6;
+  --blue: #3b82f6;
+  --green: #10b981;
+  --red: #ef4444;
+  --orange: #f59e0b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg);
+  color: #e5e7eb;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 9px 14px;
+  background: #1b263b;
+  color: #e5e7eb;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  background: #293751;
+  border-color: var(--purple);
+}
+
+input,
+select,
+textarea {
+  color: #e5e7eb;
+  background: #0d1423;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+  outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--purple);
+}
+
+h1, h2, h3, h4, p {
+  margin-top: 0;
+}
+
+a {
+  color: #a78bfa;
+  text-decoration: none;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+main {
+  color: #e5e7eb;
+}
+
+header {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 18px;
+}
+
+header h1 {
+  color: #f8fafc;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  text-align: left;
+  padding: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #202b3e;
+  font-size: 13px;
+}
+
+tr:hover td {
+  background: #172033;
+}
+
+@media (max-width: 700px) {
+  header {
+    align-items: flex-start !important;
+  }
+
+  header h1 {
+    font-size: 21px;
+  }
+
+  main {
+    padding: 16px !important;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+}
