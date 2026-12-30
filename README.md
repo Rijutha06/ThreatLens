@@ -6,7 +6,11 @@
 
 ThreatLens is a mini-SIEM cybersecurity platform designed to detect suspicious activities, correlate security alerts, enrich indicators using threat intelligence, and support security analysts during incident investigation.
 
-It combines rule-based detection, MITRE ATT&CK mapping, threat intelligence matching, risk assessment, attack chain correlation, and case management through an interactive security dashboard.
+IIt combines rule-based detection, MITRE ATT&CK mapping, threat intelligence matching, risk assessment, attack chain correlation, and case management through an interactive security dashboard.
+
+## Dashboard Preview
+
+![ThreatLens Dashboard](threatlens-dashboard.png)
 
 ---
 
@@ -194,8 +198,8 @@ Install the following:
 ### 1. Clone the Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd threatlens-submission
+git clone https://github.com/Rijutha06/ThreatLens.git
+cd ThreatLens
 ```
 
 ### 2. Backend Setup
@@ -288,7 +292,8 @@ npm run build
 From the project root:
 
 ```powershell
-python -m pytest
+python -m pytest -v
+**Latest test result:** 4 passed, 1 warning (17.30 seconds).
 ```
 
 ### Backend Health Check
@@ -365,7 +370,6 @@ ThreatLens aims to demonstrate how security event detection, threat intelligence
 
 The project provides a practical demonstration of workflows commonly associated with Security Operations Centre (SOC) monitoring and investigation.
 
----
 
 **ThreatLens**
 
