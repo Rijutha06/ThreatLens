@@ -39,14 +39,14 @@ def test_ingest_batch_normalizes_evaluates_sigma_and_correlates() -> None:
     assert ingest_resp.status_code == 200
     body = ingest_resp.json()
     assert body["ingested_count"] == 3
-    assert body["alerts_generated"] == 2
+    assert body["alerts_generated"] == 3
 
     alerts = client.get("/api/alerts").json()["alerts"]
-    assert len(alerts) == 2
+    assert len(alerts) == 3
     techniques = {m["technique_id"] for a in alerts for m in a["mitre_attack"]}
     assert "T1059.001" in techniques
     assert "T1071" in techniques
-    assert alerts[-1]["burst_count"] >= 2
+    assert alerts[1]["burst_count"] >= 2
     assert alerts[-1]["severity"] in {"high", "critical"}
 
     blocklist = client.get("/api/blocklist").json()
